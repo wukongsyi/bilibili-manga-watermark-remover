@@ -1,0 +1,4 @@
+{
+  "name": "bilibili-manga-watermark-remover",
+  "install": "bash .cursor/install.sh"
+}
